@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "convex": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-convex"
+      ],
+      "env": {
+        "CONVEX_DEPLOYMENT": "${CONVEX_DEPLOYMENT}",
+        "CONVEX_URL": "${CONVEX_URL}"
+      }
+    }
+  }
+}
+
+
